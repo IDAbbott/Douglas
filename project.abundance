@@ -128,7 +128,8 @@
         },
         {
           "name": "yDist",
-          "ioValue": -19
+          "ioValue": -19,
+          "currentEquation": "-19"
         },
         {
           "name": "zDist",
