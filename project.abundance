@@ -137,34 +137,6 @@
       ]
     },
     {
-      "atomType": "Assembly",
-      "x": 0.4657,
-      "y": 0.517,
-      "uniqueID": "id-319",
-      "ioValues": [
-        {
-          "name": "makeDisjoint",
-          "ioValue": true
-        },
-        {
-          "name": "Shape 1",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "Shape2",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "Shape3",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "Shape4",
-          "ioValue": "__GEOMETRY_INPUT__"
-        }
-      ]
-    },
-    {
       "atomType": "Move",
       "x": 0.3671,
       "y": 0.7,
@@ -935,17 +907,7 @@
     {
       "ap2Name": "Shape 1",
       "ap1ID": "id-305",
-      "ap2ID": "id-319"
-    },
-    {
-      "ap2Name": "Shape 1",
-      "ap1ID": "id-305",
       "ap2ID": "id-813"
-    },
-    {
-      "ap2Name": "Shape2",
-      "ap1ID": "id-309",
-      "ap2ID": "id-319"
     },
     {
       "ap2Name": "Shape2",
@@ -966,11 +928,6 @@
       "ap2Name": "remove",
       "ap1ID": "id-353",
       "ap2ID": "id-359"
-    },
-    {
-      "ap2Name": "Shape3",
-      "ap1ID": "id-359",
-      "ap2ID": "id-319"
     },
     {
       "ap2Name": "Shape3",
