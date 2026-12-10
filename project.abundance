@@ -333,14 +333,14 @@
         },
         {
           "name": "Part Name",
-          "ioValue": "XmasBrooke",
-          "currentEquation": "XmasBrooke"
+          "ioValue": "XmasDoug",
+          "currentEquation": "XmasDoug"
         }
       ],
       "type": null,
       "resolution": 96,
       "importIndex": 0,
-      "partName": "XmasBrooke"
+      "partName": "XmasDoug"
     },
     {
       "atomType": "GitHubMolecule",
