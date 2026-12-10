@@ -82,8 +82,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.6218,
-      "y": 0.217,
+      "x": 0.6063,
+      "y": 0.5,
       "uniqueID": "id-298",
       "ioValues": [
         {
@@ -310,8 +310,8 @@
     },
     {
       "atomType": "Export",
-      "x": 0.5738,
-      "y": 0.6936,
+      "x": 0.7787,
+      "y": 0.7362,
       "uniqueID": "id-380",
       "ioValues": [
         {
@@ -878,6 +878,27 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
+    },
+    {
+      "atomType": "Fusion",
+      "x": 0.488,
+      "y": 0.3574,
+      "uniqueID": "id-813",
+      "ioValues": [
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "unionType": "Fusion"
     }
   ],
   "allConnectors": [
@@ -917,14 +938,19 @@
       "ap2ID": "id-319"
     },
     {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-305",
+      "ap2ID": "id-813"
+    },
+    {
       "ap2Name": "Shape2",
       "ap1ID": "id-309",
       "ap2ID": "id-319"
     },
     {
-      "ap2Name": "geometry",
-      "ap1ID": "id-319",
-      "ap2ID": "id-298"
+      "ap2Name": "Shape2",
+      "ap1ID": "id-309",
+      "ap2ID": "id-813"
     },
     {
       "ap2Name": "retain",
@@ -945,6 +971,11 @@
       "ap2Name": "Shape3",
       "ap1ID": "id-359",
       "ap2ID": "id-319"
+    },
+    {
+      "ap2Name": "Shape3",
+      "ap1ID": "id-359",
+      "ap2ID": "id-813"
     },
     {
       "ap2Name": "retain",
@@ -1010,6 +1041,11 @@
       "ap2Name": "geometry",
       "ap1ID": "id-677",
       "ap2ID": "id-333"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-813",
+      "ap2ID": "id-298"
     }
   ],
   "unitsKey": "MM",
